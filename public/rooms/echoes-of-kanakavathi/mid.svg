@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="echoes-of-kanakavathi-shrine-arch" transform="translate(0 -24)" fill="none" stroke="#1E0E03" stroke-linejoin="round">
+    <path d="M488 638V372A212 212 0 0 1 912 372V638" stroke-width="24"/>
+    <path d="M512 638V374A188 188 0 0 1 888 374V638" stroke="#B58865" stroke-width="7"/>
+    <path d="M536 638V378A164 164 0 0 1 864 378V638" stroke="#A02B22" stroke-width="8"/>
+    <path d="M551 392Q700 260 849 392" stroke="#D07848" stroke-width="6"/>
+  </g>
+  <g class="echoes-of-kanakavathi-carved-pillars" transform="translate(0 -24)" stroke="#1E0E03" stroke-width="9" stroke-linejoin="round">
+    <g transform="translate(430 0)">
+      <path d="M44 304H126V337H44ZM53 337H117V586H53ZM37 586H133V622H37Z" fill="#1E0E03"/>
+      <path d="M56 352H114V570H56ZM36 292H134V304H36ZM28 622H142V640H28Z" fill="#B58865" stroke-width="5"/>
+      <path d="M70 355V570M100 355V570" fill="none" stroke="#D07848" stroke-width="5"/>
+      <path d="M37 321H133M37 598H133" fill="none" stroke="#A02B22" stroke-width="8"/>
+    </g>
+    <g transform="translate(790 0)">
+      <path d="M44 304H126V337H44ZM53 337H117V586H53ZM37 586H133V622H37Z" fill="#1E0E03"/>
+      <path d="M56 352H114V570H56ZM36 292H134V304H36ZM28 622H142V640H28Z" fill="#B58865" stroke-width="5"/>
+      <path d="M70 355V570M100 355V570" fill="none" stroke="#D07848" stroke-width="5"/>
+      <path d="M37 321H133M37 598H133" fill="none" stroke="#A02B22" stroke-width="8"/>
+    </g>
+  </g>
+  <g class="echoes-of-kanakavathi-brocade-curtains" stroke="#1E0E03" stroke-width="9" stroke-linejoin="round">
+    <path d="M135 142Q382 223 646 152Q795 113 952 149L937 214Q791 187 652 245Q402 305 158 214Z" fill="#A02B22"/>
+    <path d="M151 204Q243 244 352 206L328 610Q245 644 160 610Z" fill="#A02B22"/>
+    <path d="M856 205Q905 232 956 205L942 607Q900 631 858 607Z" fill="#A02B22"/>
+    <path d="M154 220Q243 260 348 224M164 594Q245 625 326 594M863 221Q905 246 950 221M862 590Q901 613 939 590" fill="none" stroke="#B58865" stroke-width="10"/>
+    <path d="M190 240Q218 360 192 568M225 253Q247 376 226 585M296 246Q279 394 300 584M879 247Q897 382 880 585M921 239Q912 390 924 586" fill="none" stroke="#D07848" stroke-width="5" opacity=".85"/>
+    <path d="M165 602Q204 625 245 612Q284 627 327 602M862 603Q902 625 940 603" fill="none" stroke="#B58865" stroke-width="11"/>
+  </g>
+  <g class="echoes-of-kanakavathi-curtain-brocade" fill="#B58865" stroke="#1E0E03" stroke-width="4" stroke-linejoin="round">
+    <g transform="translate(0 0)"><path d="M205 286L220 301L205 316L190 301Z"/><path d="M205 278Q196 289 205 296Q214 289 205 278Z" fill="#D07848"/></g>
+    <g transform="translate(0 0)"><path d="M265 306L280 321L265 336L250 321Z"/><path d="M265 298Q256 309 265 316Q274 309 265 298Z" fill="#D07848"/></g>
+    <g transform="translate(0 0)"><path d="M205 390L220 405L205 420L190 405Z"/><path d="M205 382Q196 393 205 400Q214 393 205 382Z" fill="#D07848"/></g>
+    <g transform="translate(0 0)"><path d="M265 410L280 425L265 440L250 425Z"/><path d="M265 402Q256 413 265 420Q274 413 265 402Z" fill="#D07848"/></g>
+    <g transform="translate(0 0)"><path d="M205 494L220 509L205 524L190 509Z"/><path d="M205 486Q196 497 205 504Q214 497 205 486Z" fill="#D07848"/></g>
+    <g transform="translate(0 0)"><path d="M265 514L280 529L265 544L250 529Z"/><path d="M265 506Q256 517 265 524Q274 517 265 506Z" fill="#D07848"/></g>
+    <g transform="translate(608 0)"><path d="M265 306L280 321L265 336L250 321Z"/><path d="M265 298Q256 309 265 316Q274 309 265 298Z" fill="#D07848"/></g>
+    <g transform="translate(608 0)"><path d="M265 410L280 425L265 440L250 425Z"/><path d="M265 402Q256 413 265 420Q274 413 265 402Z" fill="#D07848"/></g>
+    <g transform="translate(608 0)"><path d="M265 514L280 529L265 544L250 529Z"/><path d="M265 506Q256 517 265 524Q274 517 265 506Z" fill="#D07848"/></g>
+  </g>
+  <g class="echoes-of-kanakavathi-lamp-cones" stroke="none">
+    <path d="M440 346L520 545L600 346Z" fill="#D07848" opacity=".55"/>
+    <path d="M736 366L812 548L888 366Z" fill="#D07848" opacity=".46"/>
+  </g>
+  <g class="echoes-of-kanakavathi-hanging-brass-lamps" stroke="#1E0E03" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M520 0V167M812 0V186" fill="none" stroke="#B58865" stroke-width="6"/>
+    <g transform="translate(520 174)">
+      <path d="M-39 0H39L28 19H-28Z" fill="#B58865"/>
+      <path d="M-28 19H28L36 76L22 101H-22L-36 76Z" fill="#D07848"/>
+      <path d="M-20 39H20V70H-20Z" fill="#B58865" stroke-width="5"/>
+      <path d="M-36 76H36M-22 101L-31 119H31L22 101" fill="#B58865"/>
+      <path d="M0 119V139" fill="none" stroke="#1E0E03" stroke-width="6"/>
+      <path d="M0 137Q-18 157 0 174Q18 157 0 137Z" fill="#D07848"/>
+    </g>
+    <g transform="translate(812 193) scale(.88)">
+      <path d="M-39 0H39L28 19H-28Z" fill="#B58865"/>
+      <path d="M-28 19H28L36 76L22 101H-22L-36 76Z" fill="#A02B22"/>
+      <path d="M-20 39H20V70H-20Z" fill="#D07848" stroke-width="5"/>
+      <path d="M-36 76H36M-22 101L-31 119H31L22 101" fill="#B58865"/>
+      <path d="M0 119V139" fill="none" stroke="#1E0E03" stroke-width="6"/>
+      <path d="M0 137Q-18 157 0 174Q18 157 0 137Z" fill="#D07848"/>
+    </g>
+  </g>
+
+</svg>

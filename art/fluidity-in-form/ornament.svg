@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <g class="fluidity-in-form-ripple-ring" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="300" r="250" stroke="#172B44" stroke-width="14"/>
+    <circle cx="300" cy="300" r="239" stroke="#51948B" stroke-width="9"/>
+    <circle cx="300" cy="300" r="234" stroke="#51708C" stroke-width="4" stroke-dasharray="2 14"/>
+    <path d="M52 300 H68 M532 300 H548 M300 52 V68 M300 532 V548" stroke="#F4ECE1" stroke-width="4"/>
+  </g>
+  <g class="fluidity-in-form-ring-pearls" fill="#F4ECE1" stroke="#172B44" stroke-width="4">
+    <circle cx="300" cy="57" r="6"/><circle cx="543" cy="300" r="6"/><circle cx="300" cy="543" r="6"/><circle cx="57" cy="300" r="6"/>
+  </g>
+  <g class="fluidity-in-form-ring-sparkles" fill="#B68A43" stroke="#172B44" stroke-width="3" stroke-linejoin="round">
+    <path d="M474 115 L485 126 L474 137 L463 126 Z"/>
+    <path d="M126 463 L137 474 L126 485 L115 474 Z"/>
+    <path d="M126 115 L137 126 L126 137 L115 126 Z"/>
+    <path d="M474 463 L485 474 L474 485 L463 474 Z"/>
+  </g>
+</svg>

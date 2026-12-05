@@ -1,0 +1,14 @@
+node_modules/
+dist/
+tmp/
+render-deps/
+render-fluidity/
+public/images.zip
+
+.DS_Store
+Thumbs.db
+*.log
+
+.env
+.env.*
+!.env.example

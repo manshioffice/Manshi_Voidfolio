@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <pattern id="videsi-nari-arch-check" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#D4A52F"/>
+      <path d="M0 0H24V24H0ZM24 24H48V48H24Z" fill="#EF6F2E"/>
+    </pattern>
+  </defs>
+  <g class="videsi-nari-arch" stroke="#243D75" stroke-width="8" stroke-linejoin="round">
+    <path d="M78 615V373A220 220 0 0 1 518 373V615Z" fill="url(#videsi-nari-arch-check)"/>
+    <path d="M163 615V381A135 135 0 0 1 433 381V615Z" fill="#243D75"/>
+    <path d="M119 615V375A179 179 0 0 1 477 375V615" fill="none" stroke="#F4E8D2" stroke-width="7"/>
+    <path d="M78 583H163M433 583H518" fill="none" stroke="#F4E8D2" stroke-width="12"/>
+  </g>
+  <g class="videsi-nari-palm-grove" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M575 618Q590 472 568 335" stroke="#EF6F2E" stroke-width="23"/>
+    <path d="M702 616Q713 486 745 377" stroke="#D4A52F" stroke-width="18"/>
+    <g stroke="#243D75" stroke-width="8">
+      <path d="M570 352Q483 296 455 226Q534 238 578 329Q564 246 604 191Q641 259 587 335Q652 265 718 270Q684 339 590 357Q674 330 733 365Q657 396 586 367" fill="#149C90"/>
+      <path d="M745 391Q676 343 665 288Q728 303 754 371Q747 305 789 260Q817 320 764 380Q820 327 871 339Q847 396 767 399Q831 390 875 431Q813 452 758 414" fill="#EF6F2E"/>
+    </g>
+    <path d="M566 430Q579 446 590 455M718 492Q732 499 744 505" stroke="#F4E8D2" stroke-width="5" opacity=".8"/>
+  </g>
+  <g class="videsi-nari-hanging-lanterns" stroke="#243D75" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M812 0V140M915 0V180" fill="none" stroke="#D4A52F" stroke-width="5"/>
+    <path d="M805 294L812 370L819 294Z" fill="#D4A52F" opacity=".3" stroke="none"/>
+    <path d="M908 302L915 378L922 302Z" fill="#D4A52F" opacity=".3" stroke="none"/>
+    <g transform="translate(812 150)">
+      <path d="M-35 0H35L27 18H-27Z" fill="#D4A52F"/>
+      <path d="M-25 18H25L38 79L20 111H-20L-38 79Z" fill="#EF6F2E"/>
+      <path d="M-20 37H20V74H-20Z" fill="#F4E8D2" stroke-width="4"/>
+      <path d="M-38 79H38M-20 111L-28 129H28L20 111" fill="#D4A52F"/>
+      <path d="M0 111V132" fill="none" stroke="#243D75" stroke-width="6"/>
+      <circle cy="144" r="8" fill="#F4E8D2"/>
+    </g>
+    <g transform="translate(915 190) scale(.88)">
+      <path d="M-35 0H35L27 18H-27Z" fill="#D4A52F"/>
+      <path d="M-25 18H25L38 79L20 111H-20L-38 79Z" fill="#149C90"/>
+      <path d="M-20 37H20V74H-20Z" fill="#F4E8D2" stroke-width="4"/>
+      <path d="M-38 79H38M-20 111L-28 129H28L20 111" fill="#D4A52F"/>
+      <path d="M0 111V132" fill="none" stroke="#243D75" stroke-width="6"/>
+      <circle cy="144" r="8" fill="#EF6F2E"/>
+    </g>
+  </g>
+  <g class="videsi-nari-lotus-crescent" stroke="#243D75" stroke-width="7" stroke-linejoin="round">
+    <path d="M668 598Q600 564 627 507Q662 521 668 566Q665 505 704 475Q738 517 690 568Q726 523 765 534Q766 579 690 602Z" fill="#EF6F2E"/>
+    <path d="M662 602Q634 583 649 552Q674 563 674 591Q683 555 709 544Q725 571 687 606Z" fill="#D4A52F"/>
+    <path d="M654 605Q680 590 711 605Q699 630 681 637Q664 629 654 605Z" fill="#149C90"/>
+    <path d="M700 495A44 44 0 1 1 746 546A34 34 0 0 0 700 495Z" fill="#F4E8D2"/>
+    <circle cx="681" cy="611" r="9" fill="#243D75" stroke="#F4E8D2" stroke-width="4"/>
+  </g>
+  <g class="videsi-nari-sunburst" transform="translate(906 555)" stroke="#243D75" stroke-width="7" stroke-linejoin="round">
+    <path d="M0-97L18-68L48-83L51-48L85-44L68-15L97 0L68 18L83 48L48 51L44 85L15 68L0 97L-18 68L-48 83L-51 48L-85 44L-68 15L-97 0L-68-18L-83-48L-48-51L-44-85L-15-68Z" fill="#D4A52F"/>
+    <circle r="54" fill="#F4E8D2"/>
+    <circle r="38" fill="#EF6F2E"/>
+    <path d="M-22 0H22M0-22V22" stroke="#D4A52F" stroke-width="6"/>
+    <circle r="8" fill="#243D75"/>
+  </g>
+  <g class="videsi-nari-floating-diamonds" fill="#F4E8D2" stroke="#243D75" stroke-width="5">
+    <path d="M535 238L551 254L535 270L519 254Z"/>
+    <path d="M752 263L763 274L752 285L741 274Z"/>
+    <path d="M993 540L1007 554L993 568L979 554Z"/>
+  </g>
+</svg>

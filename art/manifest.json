@@ -1,0 +1,147 @@
+{
+  "rooms": [
+    {
+      "slug": "intro",
+      "title": "A World, Woven",
+      "palette": [
+        "#FEFEFE",
+        "#9A8CFC",
+        "#3661FE",
+        "#33D1F9",
+        "#332B69"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "fluidity-in-form",
+      "title": "Fluidity in Form",
+      "palette": [
+        "#172B44",
+        "#51708C",
+        "#51948B",
+        "#F4ECE1",
+        "#282C2D",
+        "#B68A43"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "videsi-nari",
+      "title": "Videsi Nari",
+      "palette": [
+        "#149C90",
+        "#396B38",
+        "#EF6F2E",
+        "#D4A52F",
+        "#C52E51",
+        "#243D75",
+        "#75452F",
+        "#F4E8D2"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "bagh-e-hind",
+      "title": "Bagh-e-Hind",
+      "palette": [
+        "#672B0F",
+        "#C38B50",
+        "#4E6F3A",
+        "#35447F",
+        "#194735"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "echoes-of-kanakavathi",
+      "title": "Echoes of Kanakavathi",
+      "palette": [
+        "#030401",
+        "#1E0E03",
+        "#A02B22",
+        "#B58865",
+        "#D07848"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "studio",
+      "title": "Studio",
+      "palette": [
+        "#FEFEFE",
+        "#243D75",
+        "#3661FE",
+        "#149C90",
+        "#D4A52F"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "education",
+      "title": "Education",
+      "palette": [
+        "#F4E8D2",
+        "#243D75",
+        "#D4A52F",
+        "#149C90"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "recognition",
+      "title": "Recognition",
+      "palette": [
+        "#243D75",
+        "#D4A52F",
+        "#F4E8D2"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "palette": [
+        "#FEFEFE",
+        "#3661FE",
+        "#9A8CFC"
+      ],
+      "parallax": {
+        "bg": 0.3,
+        "mid": 1,
+        "fg": 1.6
+      }
+    }
+  ]
+}

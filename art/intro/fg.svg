@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="intro-scissors" stroke="#332B69" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="243" cy="238" r="46" fill="none"/>
+    <circle cx="341" cy="310" r="46" fill="none"/>
+    <path d="M290 259 L489 148 Q502 141 509 151 Q514 160 501 168 L309 292 Z" fill="#9A8CFC"/>
+    <path d="M303 278 L497 377 Q510 383 504 394 Q499 403 486 396 L289 292 Z" fill="#33D1F9"/>
+    <circle cx="296" cy="276" r="13" fill="#FEFEFE"/>
+  </g>
+  <path class="intro-loose-thread" d="M689 613 C741 579 777 611 767 648 C754 697 697 700 710 750 C725 810 824 787 865 825 C903 860 855 904 806 884 C761 865 790 825 835 841 C881 857 941 901 1014 876" fill="none" stroke="#332B69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="intro-thread-tail" fill="none" stroke="#3661FE" stroke-width="3" stroke-linecap="round">
+    <path d="M689 613 C741 579 777 611 767 648 C754 697 697 700 710 750 C725 810 824 787 865 825 C903 860 855 904 806 884 C761 865 790 825 835 841 C881 857 941 901 1014 876"/>
+  </g>
+  <g class="intro-diamonds" fill="#33D1F9" stroke="#332B69" stroke-width="4" stroke-linejoin="round">
+    <path d="M689 613 L701 626 L689 639 L677 626 Z"/>
+    <path d="M1014 876 L1026 889 L1014 902 L1002 889 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="fluidity-in-form-shell" transform="translate(-14 488)" stroke="#172B44" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#B68A43" d="M12 58 C15 24 38 3 70 0 C102 3 125 24 128 58 L128 111 Q116 101 105 111 Q93 101 82 111 Q70 100 58 111 Q46 101 34 111 Q22 101 12 111 Z"/>
+    <path d="M70 57 L21 57 M70 57 L37 24 M70 57 L59 12 M70 57 L83 12 M70 57 L104 24 M70 57 L119 57 M70 57 L71 105" fill="none" stroke-width="4" opacity=".75"/>
+  </g>
+  <g class="fluidity-in-form-coral-outline" fill="none" stroke="#172B44" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M860 626 C862 588 859 553 843 522 M858 584 C829 559 814 532 813 505 M860 572 C883 546 894 520 894 494 M842 524 C821 496 818 476 827 455 M894 502 C917 482 921 458 913 440 M811 508 C788 486 781 467 786 449"/>
+  </g>
+  <g class="fluidity-in-form-coral" fill="none" stroke="#51948B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M860 626 C862 588 859 553 843 522 M858 584 C829 559 814 532 813 505 M860 572 C883 546 894 520 894 494 M842 524 C821 496 818 476 827 455 M894 502 C917 482 921 458 913 440 M811 508 C788 486 781 467 786 449"/>
+  </g>
+  <g class="fluidity-in-form-coral-tips" fill="#51948B" stroke="#172B44" stroke-width="6">
+    <circle cx="827" cy="455" r="12"/><circle cx="913" cy="440" r="12"/><circle cx="786" cy="449" r="12"/>
+  </g>
+  <g class="fluidity-in-form-foreground-ripples" fill="none" stroke="#B68A43" stroke-width="5" opacity=".9" stroke-linecap="round">
+    <path d="M690 608 C731 594 773 594 812 604"/>
+    <path d="M692 621 C735 609 776 609 807 619"/>
+  </g>
+</svg>

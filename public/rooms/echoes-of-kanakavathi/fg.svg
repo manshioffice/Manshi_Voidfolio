@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="echoes-of-kanakavathi-jewelry-necklace" fill="none" stroke="#B58865" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M468 520Q610 644 766 520" stroke-width="9"/>
+    <path d="M488 533Q610 652 746 533" stroke="#D07848" stroke-width="5"/>
+    <path d="M490 541Q508 551 526 563M552 578Q570 587 588 591M632 592Q650 585 669 574M710 556Q727 546 740 536" stroke-width="6"/>
+  </g>
+  <g class="echoes-of-kanakavathi-jhumka-pendant" transform="translate(740 500)" stroke="#1E0E03" stroke-width="7" stroke-linejoin="round">
+    <path d="M0-8V19" fill="none" stroke="#B58865" stroke-width="6"/>
+    <path d="M-35 20Q0 2 35 20L28 45Q0 56-28 45Z" fill="#B58865"/>
+    <path d="M-28 45Q-24 86 0 98Q24 86 28 45Z" fill="#D07848"/>
+    <path d="M-18 51L0 76L18 51M0 75V98" fill="none" stroke="#B58865" stroke-width="6"/>
+    <circle cx="0" cy="108" r="7" fill="#B58865"/>
+  </g>
+  <g class="echoes-of-kanakavathi-floor-lamp" transform="translate(924 590)" stroke="#1E0E03" stroke-width="8" stroke-linejoin="round">
+    <path d="M-47 0H47L33 20H-33Z" fill="#B58865"/>
+    <path d="M-34 20H34L43 73L25 99H-25L-43 73Z" fill="#D07848"/>
+    <path d="M-22 40H22V69H-22Z" fill="#B58865" stroke-width="5"/>
+    <path d="M-43 73H43M-25 99L-37 119H37L25 99" fill="#B58865"/>
+    <path d="M0 119V151" fill="none" stroke="#B58865" stroke-width="7"/>
+    <path d="M0 147Q-20 170 0 190Q20 170 0 147Z" fill="#D07848"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <g class="bagh-e-hind-lens-grooves" fill="none" stroke-linecap="round">
+    <circle cx="300" cy="300" r="260" stroke="#672B0F" stroke-width="18"/>
+    <circle cx="300" cy="300" r="248" stroke="#C38B50" stroke-width="12"/>
+    <circle cx="300" cy="300" r="237" stroke="#194735" stroke-width="10"/>
+    <circle cx="300" cy="300" r="231" stroke="#672B0F" stroke-width="4"/>
+  </g>
+  <g class="bagh-e-hind-lens-diaphragm" stroke="#672B0F" stroke-width="5" stroke-linejoin="round">
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(45 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(90 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(135 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(180 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(225 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(270 300 300)"/>
+    <path d="M283 47L300 29L317 47L300 58Z" fill="#C38B50" transform="rotate(315 300 300)"/>
+  </g>
+</svg>

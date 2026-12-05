@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#030401"/>
+  <g class="echoes-of-kanakavathi-shadow-arches" fill="none" stroke="#1E0E03" stroke-width="12" opacity=".9">
+    <path d="M385 680V438A330 330 0 0 1 1045 438V680"/>
+    <path d="M445 680V448A270 270 0 0 1 985 448V680" stroke-width="6"/>
+    <path d="M660 275V185M630 215H690M645 244H675" stroke-width="7"/>
+    <path d="M720 280V195M695 222H745M705 250H735" stroke-width="6"/>
+  </g>
+
+</svg>

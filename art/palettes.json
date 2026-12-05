@@ -1,0 +1,56 @@
+{
+  "intro": {
+    "source": "Cover page 1, sampled from rendered PDF pixels; the cover contains no labeled palette swatches. The ink color is a dark tint of the sampled violet.",
+    "palette": [
+      "#FEFEFE",
+      "#9A8CFC",
+      "#3661FE",
+      "#33D1F9",
+      "#332B69"
+    ]
+  },
+  "fluidity-in-form": {
+    "source": "Page 5 mood board, sampled from the five circular palette swatches; page 9 Bag 4, sampled from its bronze-gold swatch.",
+    "palette": [
+      "#172B44",
+      "#51708C",
+      "#51948B",
+      "#F4ECE1",
+      "#282C2D",
+      "#B68A43"
+    ]
+  },
+  "videsi-nari": {
+    "source": "Page 14, sampled from the eight rectangular palette swatches.",
+    "palette": [
+      "#149C90",
+      "#396B38",
+      "#EF6F2E",
+      "#D4A52F",
+      "#C52E51",
+      "#243D75",
+      "#75452F",
+      "#F4E8D2"
+    ]
+  },
+  "bagh-e-hind": {
+    "source": "Page 20, four rectangular swatches; page 21, bottle-green textile variant sampled from the fabric image.",
+    "palette": [
+      "#672B0F",
+      "#C38B50",
+      "#4E6F3A",
+      "#35447F",
+      "#194735"
+    ]
+  },
+  "echoes-of-kanakavathi": {
+    "source": "Representative tones sampled from the supplied images.zip editorial-chiaroscuro and editorial-warm-light reference images; no labeled palette swatches appear in the PDF.",
+    "palette": [
+      "#030401",
+      "#1E0E03",
+      "#A02B22",
+      "#B58865",
+      "#D07848"
+    ]
+  }
+}

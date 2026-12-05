@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <pattern id="intro-contour" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <path d="M0 7 H28 M0 21 H28" fill="none" stroke="#FEFEFE" stroke-width="2" opacity=".28"/>
+    </pattern>
+  </defs>
+  <g class="intro-ribbons" stroke="#332B69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#9A8CFC" d="M-50 270 C165 222 242 331 446 313 C642 296 694 202 865 215 C927 220 977 246 1010 278 L1010 351 C925 325 867 297 783 301 C643 308 573 389 393 395 C216 400 96 322 -50 350 Z"/>
+    <path fill="#3661FE" d="M-50 390 C140 350 274 439 431 440 C616 441 712 346 857 354 C926 357 977 380 1018 415 L1018 497 C927 459 873 433 801 441 C654 458 568 525 397 526 C223 527 93 452 -50 474 Z"/>
+    <path fill="#33D1F9" d="M-50 523 C142 472 271 553 422 566 C591 580 699 495 844 493 C918 492 972 518 1018 552 L1018 625 C924 590 876 571 805 578 C650 593 567 650 397 653 C224 656 91 584 -50 607 Z"/>
+  </g>
+  <g class="intro-contours" fill="url(#intro-contour)" stroke="none" aria-hidden="true">
+    <path d="M-50 270 C165 222 242 331 446 313 C642 296 694 202 865 215 C927 220 977 246 1010 278 L1010 351 C925 325 867 297 783 301 C643 308 573 389 393 395 C216 400 96 322 -50 350 Z"/>
+    <path d="M-50 390 C140 350 274 439 431 440 C616 441 712 346 857 354 C926 357 977 380 1018 415 L1018 497 C927 459 873 433 801 441 C654 458 568 525 397 526 C223 527 93 452 -50 474 Z"/>
+    <path d="M-50 523 C142 472 271 553 422 566 C591 580 699 495 844 493 C918 492 972 518 1018 552 L1018 625 C924 590 876 571 805 578 C650 593 567 650 397 653 C224 656 91 584 -50 607 Z"/>
+  </g>
+  <g class="intro-needle" stroke="#332B69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M820 175 L966 305" fill="none"/>
+    <path d="M808 164 Q793 155 784 169 Q777 181 790 191 L806 195 Q818 189 820 175 Z" fill="none"/>
+    <path d="M966 305 L978 316" fill="none"/>
+  </g>
+  <g class="intro-sparkles" fill="#3661FE" stroke="#332B69" stroke-width="3" stroke-linejoin="round">
+    <path d="M581 179 Q588 198 607 205 Q588 212 581 231 Q574 212 555 205 Q574 198 581 179 Z"/>
+    <path d="M1024 208 Q1029 222 1043 227 Q1029 232 1024 246 Q1019 232 1005 227 Q1019 222 1024 208 Z"/>
+    <path d="M1037 704 Q1043 720 1059 726 Q1043 732 1037 748 Q1031 732 1015 726 Q1031 720 1037 704 Z"/>
+    <path d="M745 688 L759 702 L745 716 L731 702 Z"/>
+  </g>
+</svg>

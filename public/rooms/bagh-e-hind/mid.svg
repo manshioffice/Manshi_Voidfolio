@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="bagh-e-hind-garden-trees" stroke="#672B0F" stroke-width="8" stroke-linejoin="round">
+    <path d="M94 608V444M95 460Q22 425 45 354Q69 313 116 350Q160 309 192 353Q216 422 115 462Z" fill="#4E6F3A"/>
+    <path d="M566 608V445M564 461Q497 428 518 366Q544 322 582 355Q621 316 656 360Q677 423 584 461Z" fill="#194735"/>
+    <path d="M76 414Q114 388 154 414M535 417Q580 388 632 414" fill="none" stroke="#C38B50" stroke-width="5"/>
+  </g>
+  <g class="bagh-e-hind-chhatris" stroke="#672B0F" stroke-width="7" stroke-linejoin="round">
+    <g transform="translate(180 270) scale(.58)">
+      <path d="M92 252H208V420H92Z" fill="#35447F"/>
+      <path d="M116 420V322Q150 279 184 322V420" fill="#C38B50"/>
+      <path d="M70 254H230V278H70Z" fill="#4E6F3A"/>
+      <path d="M35 238Q48 212 78 204Q78 171 108 151Q130 137 150 114Q170 137 192 151Q222 171 222 204Q252 212 265 238Q230 258 150 258Q70 258 35 238Z" fill="#35447F"/>
+      <path d="M78 235Q102 208 118 231Q132 204 150 230Q168 204 182 231Q198 208 222 235" fill="none" stroke="#C38B50" stroke-width="9"/>
+      <path d="M150 114V77M138 80Q150 59 162 80L150 94Z" fill="#C38B50"/>
+    </g>
+    <g transform="translate(290 190) scale(.85)">
+      <path d="M92 252H208V420H92Z" fill="#194735"/>
+      <path d="M116 420V322Q150 279 184 322V420" fill="#C38B50"/>
+      <path d="M70 254H230V278H70Z" fill="#4E6F3A"/>
+      <path d="M35 238Q48 212 78 204Q78 171 108 151Q130 137 150 114Q170 137 192 151Q222 171 222 204Q252 212 265 238Q230 258 150 258Q70 258 35 238Z" fill="#4E6F3A"/>
+      <path d="M78 235Q102 208 118 231Q132 204 150 230Q168 204 182 231Q198 208 222 235" fill="none" stroke="#C38B50" stroke-width="9"/>
+      <path d="M150 114V77M138 80Q150 59 162 80L150 94Z" fill="#C38B50"/>
+      <path d="M105 286V407M150 286V407M195 286V407" fill="none" stroke="#C38B50" stroke-width="6"/>
+    </g>
+    <g transform="translate(505 280) scale(.55)">
+      <path d="M92 252H208V420H92Z" fill="#35447F"/>
+      <path d="M116 420V322Q150 279 184 322V420" fill="#C38B50"/>
+      <path d="M70 254H230V278H70Z" fill="#4E6F3A"/>
+      <path d="M35 238Q48 212 78 204Q78 171 108 151Q130 137 150 114Q170 137 192 151Q222 171 222 204Q252 212 265 238Q230 258 150 258Q70 258 35 238Z" fill="#35447F"/>
+      <path d="M78 235Q102 208 118 231Q132 204 150 230Q168 204 182 231Q198 208 222 235" fill="none" stroke="#C38B50" stroke-width="9"/>
+      <path d="M150 114V77M138 80Q150 59 162 80L150 94Z" fill="#C38B50"/>
+    </g>
+  </g>
+  <g class="bagh-e-hind-camera" stroke="#672B0F" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#35447F" fill-rule="evenodd" d="M700 340Q700 285 755 285H942L1008 208H1105L1152 285H1682Q1740 285 1740 343V690Q1740 748 1682 748H755Q700 748 700 690Z M1496 450A236 236 0 1 1 1024 450A236 236 0 1 1 1496 450Z"/>
+    <path d="M748 293H944L1005 222H1095L1138 293" fill="none" stroke="#C38B50" stroke-width="8"/>
+    <path d="M755 337H950V418H755Z" fill="#C38B50"/>
+    <path d="M779 354H924V402H779Z" fill="#194735" stroke-width="6"/>
+    <circle cx="821" cy="377" r="12" fill="#C38B50" stroke-width="5"/>
+    <circle cx="882" cy="377" r="12" fill="#C38B50" stroke-width="5"/>
+    <path d="M755 454H948M755 484H922M755 514H895" fill="none" stroke="#C38B50" stroke-width="6"/>
+    <circle cx="1669" cy="364" r="24" fill="#C38B50" stroke-width="7"/>
+    <circle cx="1669" cy="364" r="8" fill="#194735" stroke-width="4"/>
+    <path d="M1701 432V587M1715 432V587" fill="none" stroke="#C38B50" stroke-width="6"/>
+    <path d="M727 400Q690 420 690 465V610Q690 655 727 674M1712 398Q1750 420 1750 465V610Q1750 655 1712 674" fill="none" stroke="#194735" stroke-width="13"/>
+    <path d="M781 703H962M1560 703H1670" fill="none" stroke="#C38B50" stroke-width="6"/>
+  </g>
+</svg>

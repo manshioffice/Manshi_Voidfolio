@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <g class="echoes-of-kanakavathi-lamp-medallion-outer" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="300" r="258" stroke="#1E0E03" stroke-width="20"/>
+    <circle cx="300" cy="300" r="248" stroke="#B58865" stroke-width="12"/>
+    <circle cx="300" cy="300" r="236" stroke="#D07848" stroke-width="7"/>
+    <circle cx="300" cy="300" r="231" stroke="#B58865" stroke-width="3"/>
+  </g>
+  <g class="echoes-of-kanakavathi-medallion-lamp-flames" stroke="#1E0E03" stroke-width="5" stroke-linejoin="round">
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#D07848"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#B58865" transform="rotate(45 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#D07848" transform="rotate(90 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#B58865" transform="rotate(135 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#D07848" transform="rotate(180 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#B58865" transform="rotate(225 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#D07848" transform="rotate(270 300 300)"/>
+    <path d="M286 55Q300 31 314 55Q313 76 300 84Q287 76 286 55Z" fill="#B58865" transform="rotate(315 300 300)"/>
+  </g>
+</svg>

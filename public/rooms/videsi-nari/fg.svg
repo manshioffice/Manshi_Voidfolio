@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g class="videsi-nari-foreground-planter" transform="translate(65 0)" stroke="#243D75" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M744 911L769 1000H949L975 911Z" fill="#EF6F2E"/>
+    <path d="M727 900H991V923H727Z" fill="#D4A52F"/>
+    <path d="M793 940H929" fill="none" stroke="#F4E8D2" stroke-width="6"/>
+    <path d="M848 900Q831 813 780 766M860 900Q876 803 936 754M846 898Q796 817 731 806M868 896Q905 825 997 803" fill="none" stroke="#149C90" stroke-width="16"/>
+    <path d="M786 776Q735 742 708 766Q733 806 835 830Q771 786 786 776Z" fill="#149C90"/>
+    <path d="M937 765Q962 721 1003 735Q1006 780 867 842Q933 794 937 765Z" fill="#149C90"/>
+    <path d="M735 811Q675 789 657 824Q688 858 840 856Q766 838 735 811Z" fill="#D4A52F"/>
+    <path d="M995 807Q1042 781 1066 812Q1044 850 876 861Q962 840 995 807Z" fill="#EF6F2E"/>
+    <path d="M847 896Q822 835 841 796Q872 834 858 896Z" fill="#F4E8D2"/>
+  </g>
+</svg>

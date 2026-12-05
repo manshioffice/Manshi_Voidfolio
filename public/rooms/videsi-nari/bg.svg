@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <pattern id="videsi-nari-damask" width="240" height="280" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#F4E8D2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".105">
+        <path d="M120 18C79 46 76 83 120 111C164 83 161 46 120 18Z"/>
+        <path d="M120 54C94 70 96 91 120 101C144 91 146 70 120 54Z"/>
+        <path d="M120 111C78 126 62 158 83 185C99 165 112 155 120 155C128 155 141 165 157 185C178 158 162 126 120 111Z"/>
+        <path d="M83 185C46 184 31 212 44 238C66 224 83 226 102 244M157 185C194 184 209 212 196 238C174 224 157 226 138 244"/>
+        <path d="M120 155V266M120 226C91 202 68 205 59 222M120 226C149 202 172 205 181 222"/>
+        <circle cx="120" cy="258" r="8"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#243D75"/>
+  <rect width="1920" height="1080" fill="url(#videsi-nari-damask)"/>
+</svg>
