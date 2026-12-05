@@ -75,6 +75,7 @@ function App() {
   const [progress, setProgress] = useState(0);
   const [target, setTarget] = useState(0);
   const [soundOn, setSoundOn] = useState(false);
+  const soundtrackRef = useRef<HTMLAudioElement>(null);
   const [profileOpen, setProfileOpen] = useState(false);
   const [detailOpen, setDetailOpen] = useState(false);
   const [lightbox, setLightbox] = useState<number | null>(null);
@@ -97,6 +98,15 @@ function App() {
     const cycle = Math.round((targetRef.current - index) / roomCopy.length);
     moveTo(index + cycle * roomCopy.length);
   }, [moveTo]);
+  const toggleSound = () => {
+    const soundtrack = soundtrackRef.current;
+    if (!soundtrack) return;
+    if (soundtrack.paused) {
+      void soundtrack.play().catch(() => setSoundOn(false));
+    } else {
+      soundtrack.pause();
+    }
+  };
 
   useEffect(() => {
     const media = matchMedia("(prefers-reduced-motion: reduce)");
@@ -201,6 +211,14 @@ function App() {
 
   return (
     <main className={"portfolio " + (reducedMotion ? "reduced-motion" : "")} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
+      <audio
+        ref={soundtrackRef}
+        src="/audio/portfolio-soundtrack.webm"
+        preload="none"
+        loop
+        onPlay={() => setSoundOn(true)}
+        onPause={() => setSoundOn(false)}
+      />
       <div className="vignette" aria-hidden="true" />
       <header className="topbar">
         <a className="brand" href="#stage">manshi kholi<span> / textile design</span></a>
@@ -264,7 +282,13 @@ function App() {
             />
           ))}
         </nav>
-        <button className="sound-toggle" type="button" onClick={() => setSoundOn(!soundOn)} aria-pressed={soundOn}>
+        <button
+          className="sound-toggle"
+          type="button"
+          onClick={toggleSound}
+          aria-pressed={soundOn}
+          aria-label={soundOn ? "Pause soundtrack" : "Play soundtrack"}
+        >
           SOUND {soundOn ? "ON" : "OFF"}<span className={soundOn ? "sound-led on" : "sound-led"} />
         </button>
       </section>
