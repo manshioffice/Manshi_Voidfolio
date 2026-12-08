@@ -28,9 +28,10 @@ export const projectAssets: Record<string, ProjectAssets> = {
   "fluidity-in-form": {
     palette: ["#162B44", "#526F8C", "#51948B", "#F2EDE1", "#282C2D"],
     images: pageImages("fluidity-in-form", 4,
-      ["cover", "mood-board", "product", "product", "product", "product", "product"],
+      ["cover", "mood-board", "mood-board", "product", "product", "product", "product", "product"],
       [
-        "Fluidity in Form concept page introducing the water-inspired collection.",
+        "Fluidity in Form project cover introducing the water-inspired collection.",
+        "Collection overview and bag design concepts.",
         "Water-elements mood board and colour palette.",
         "Bag 1: cloud appliqué and pearl-rain drawstring bag.",
         "Bag 2: ivory clutch embellished with pearls and suspended droplets.",
@@ -41,7 +42,7 @@ export const projectAssets: Record<string, ProjectAssets> = {
   },
   "videsi-nari": {
     palette: ["#149C90", "#386B38", "#EE702D", "#C62E51", "#233F75"],
-    images: pageImages("videsi-nari", 11,
+    images: pageImages("videsi-nari", 12,
       ["cover", "mood-board", "mood-board", "palette", "print", "looks", "print", "looks", "print", "looks"],
       [
         "Videsi Nari: Neo-Mughal Tropicalet project cover.",
@@ -58,7 +59,7 @@ export const projectAssets: Record<string, ProjectAssets> = {
   },
   "bagh-e-hind": {
     palette: ["#672C10", "#C38B4E", "#506F3B", "#34447C"],
-    images: pageImages("bagh-e-hind", 21,
+    images: pageImages("bagh-e-hind", 22,
       ["cover", "mood-board", "print", "product", "print", "product", "print", "product", "print", "product", "print", "product", "print", "product", "print", "product"],
       [
         "Bagh-e-Hind contemporary Indian botanical collection cover.",
@@ -81,7 +82,7 @@ export const projectAssets: Record<string, ProjectAssets> = {
   },
   "echoes-of-kanakavathi": {
     palette: ["#030401", "#1E0E03", "#A02B22", "#B58865", "#D07848"],
-    images: pageImages("echoes-of-kanakavathi", 37,
+    images: pageImages("echoes-of-kanakavathi", 38,
       ["editorial", "editorial", "editorial", "editorial"],
       [
         "Echoes of Kanakavathi concept note, editorial images and credits.",

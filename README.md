@@ -25,7 +25,7 @@ Vite writes the production site to `dist/`.
 - **Vercel:** Import this repository, keep the build command `npm run build`, and set the output directory to `dist`.
 - **Netlify:** Create a site from the repository, use `npm run build` as the build command and `dist` as the publish directory.
 
-Project and profile text lives in `src/data/content.ts`; artwork pages and colour palettes are indexed in `src/data/assets.ts`. The current 41-page portfolio PDF is available from `public/portfolio-2026.pdf`; its embedded images are optimized for sharing while retaining selectable text.
+Project and profile text lives in `src/data/content.ts`; artwork pages and colour palettes are indexed in `src/data/assets.ts`. The current 42-page portfolio PDF is available from `public/portfolio-2026.pdf`; rendered for compact screen viewing.
 
 ## Project map
 
